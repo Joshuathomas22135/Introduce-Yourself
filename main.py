@@ -1,0 +1,7 @@
+# Write a Python program that takes a name as an input from the user and then creates a function 
+# that accepts the same name as a parameter and introduces the user.
+
+def introduce(name):
+    return f"Hello the user is {name}. And he likes to play games."
+
+print(introduce("Joshua"))
